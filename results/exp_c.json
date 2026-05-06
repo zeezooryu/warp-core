@@ -1,0 +1,203 @@
+{
+  "by_codebase": {
+    "curl": {
+      "loc": 182088,
+      "cve_count": 1,
+      "ar1_totals": {
+        "VALID": 1764,
+        "INVALID": 48,
+        "UNKNOWN": 1035,
+        "n_calls": 1102,
+        "n_pairs": 2847
+      },
+      "ar0_totals": {
+        "VALID": 35,
+        "INVALID": 9,
+        "UNKNOWN": 23,
+        "n_claims": 67
+      },
+      "ar1_recall": {
+        "targets": [
+          "Curl_close"
+        ],
+        "preserved": 1,
+        "expected": 1,
+        "recall": 1.0
+      },
+      "ar0_recall": {
+        "targets": [
+          "Curl_close"
+        ],
+        "preserved": 1,
+        "expected": 1,
+        "recall": 1.0
+      }
+    },
+    "libgd": {
+      "loc": 59801,
+      "cve_count": 3,
+      "ar1_totals": {
+        "VALID": 820,
+        "INVALID": 0,
+        "UNKNOWN": 427,
+        "n_calls": 586,
+        "n_pairs": 1247
+      },
+      "ar0_totals": {
+        "VALID": 763,
+        "INVALID": 0,
+        "UNKNOWN": 45,
+        "n_claims": 808
+      },
+      "ar1_recall": {
+        "targets": [
+          "gdImageBmpPtr",
+          "gdImageGd2Ptr",
+          "gdImageGifPtr",
+          "gdImageJpegPtr",
+          "gdImageWBMPPtr"
+        ],
+        "preserved": 5,
+        "expected": 5,
+        "recall": 1.0
+      },
+      "ar0_recall": {
+        "targets": [
+          "gdImageBmpPtr",
+          "gdImageGd2Ptr",
+          "gdImageGifPtr",
+          "gdImageJpegPtr",
+          "gdImageWBMPPtr"
+        ],
+        "preserved": 5,
+        "expected": 5,
+        "recall": 1.0
+      }
+    },
+    "libpng": {
+      "loc": 95088,
+      "cve_count": 1,
+      "ar1_totals": {
+        "VALID": 1775,
+        "INVALID": 23,
+        "UNKNOWN": 552,
+        "n_calls": 807,
+        "n_pairs": 2350
+      },
+      "ar0_totals": {
+        "VALID": 0,
+        "INVALID": 0,
+        "UNKNOWN": 0,
+        "n_claims": 0
+      },
+      "ar1_recall": {
+        "targets": [
+          "png_image_free"
+        ],
+        "preserved": 1,
+        "expected": 1,
+        "recall": 1.0
+      },
+      "ar0_recall": {
+        "targets": [
+          "png_image_free"
+        ],
+        "preserved": 1,
+        "expected": 1,
+        "recall": 1.0
+      }
+    },
+    "libzip": {
+      "loc": 24366,
+      "cve_count": 1,
+      "ar1_totals": {
+        "VALID": 1611,
+        "INVALID": 22,
+        "UNKNOWN": 191,
+        "n_calls": 601,
+        "n_pairs": 1824
+      },
+      "ar0_totals": {
+        "VALID": 1691,
+        "INVALID": 7,
+        "UNKNOWN": 0,
+        "n_claims": 1698
+      },
+      "ar1_recall": {
+        "targets": [
+          "_zip_dirent_read"
+        ],
+        "preserved": 1,
+        "expected": 1,
+        "recall": 1.0
+      },
+      "ar0_recall": {
+        "targets": [
+          "_zip_dirent_read"
+        ],
+        "preserved": 1,
+        "expected": 1,
+        "recall": 1.0
+      }
+    },
+    "gm": {
+      "loc": 339076,
+      "cve_count": 2,
+      "ar1_totals": {
+        "VALID": 11827,
+        "INVALID": 212,
+        "UNKNOWN": 15445,
+        "n_calls": 6135,
+        "n_pairs": 27484
+      },
+      "ar0_totals": {
+        "VALID": 207092,
+        "INVALID": 19888,
+        "UNKNOWN": 28892,
+        "n_claims": 255872
+      },
+      "ar1_recall": {
+        "targets": [
+          "ReadJNGImage",
+          "ReadMNGImage",
+          "ReadOneJNGImage",
+          "ThrowException"
+        ],
+        "preserved": 2,
+        "expected": 4,
+        "recall": 0.5
+      },
+      "ar0_recall": {
+        "targets": [
+          "ReadJNGImage",
+          "ReadMNGImage",
+          "ReadOneJNGImage",
+          "ThrowException"
+        ],
+        "preserved": 2,
+        "expected": 4,
+        "recall": 0.5
+      }
+    }
+  },
+  "totals": {
+    "ar1": {
+      "VALID": 17797,
+      "INVALID": 305,
+      "UNKNOWN": 17650,
+      "n_calls": 9231,
+      "n_pairs": 35752
+    },
+    "ar0": {
+      "VALID": 209581,
+      "INVALID": 19904,
+      "UNKNOWN": 28960,
+      "n_claims": 258445
+    },
+    "ar1_prune_rate": 0.008530991273215485,
+    "ar0_reject_rate": 0.07701445181760143,
+    "cve_total": 8,
+    "cve_recall_ar1": 1.0,
+    "cve_recall_ar0": 1.0
+  }
+}
